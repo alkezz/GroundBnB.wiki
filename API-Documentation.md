@@ -1,3 +1,5 @@
+# [Return Home](https://github.com/alkezz/API-project/wiki)
+
 ### All endpoints that require authentication
 
 All endpoints that require a current user to be logged in.
