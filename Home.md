@@ -8,3 +8,6 @@ Schema of the SQlite3 database.
 
 ## [Feature List](https://github.com/alkezz/API-project/wiki/Feature-List)
 Details of my clones features!
+
+## [Redux Store Shape](https://github.com/alkezz/API-project/wiki/Redux-Store-Shape)
+Pseudo code for the Redux store state.
