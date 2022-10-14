@@ -1,3 +1,5 @@
+## [Return Home](https://github.com/alkezz/API-project/wiki)
+
 # User Authentication
 * New Users to the site can register an account using an email/username and providing a password. Validation handlers take care of the data being passed in, if the data is invalid, it will respond with error messages to appropriately fix the invalid data.
 * New users to the site can also make use of a demo user to get full functionality of the app without having to sign up.
