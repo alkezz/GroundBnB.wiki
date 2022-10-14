@@ -5,3 +5,6 @@ API routes used to interact with the database.
 
 ## [Database Schema](https://github.com/alkezz/API-project/wiki/Database-Schema)
 Schema of the SQlite3 database.
+
+## [Feature List](https://github.com/alkezz/API-project/wiki/Feature-List)
+Details of my clones features!
